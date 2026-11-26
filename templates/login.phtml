@@ -8,7 +8,7 @@
 
 <?php endif; ?>
 
-<form action="/TPE_WEB2/login" method="POST">
+<form action="<?= BASE_URL ?>login" method="POST">
 
     <label>Usuario:</label>
     <input type="text" name="usuario" required>
@@ -26,6 +26,6 @@
 
 <br>
 
-<a href="/TPE_WEB2/entradas">Volver</a>
+<a href="<?= BASE_URL ?>entradas">Volver</a>
 
 <?php require './templates/footer.phtml'; ?>

@@ -2,15 +2,14 @@
 
 <h1>Editar cliente</h1>
 
-<form action="/TPE_WEB2/cliente/editar/<?= $cliente->id_cliente ?>" method="POST">
+<form action="<?= BASE_URL ?>cliente/editar/<?= $cliente->id_cliente ?>" method="POST">
 
     <label>Nombre:</label>
     <input
         type="text"
         name="nombre"
         value="<?= $cliente->nombre ?>"
-        required
-    >
+        required>
 
     <br><br>
 
@@ -19,8 +18,7 @@
         type="date"
         name="fecha_nacimiento"
         value="<?= $cliente->fecha_nacimiento ?>"
-        required
-    >
+        required>
 
     <br><br>
 
@@ -28,8 +26,7 @@
         <input
             type="checkbox"
             name="socio"
-            <?= $cliente->socio ? 'checked' : '' ?>
-        >
+            <?= $cliente->socio ? 'checked' : '' ?>>
         Es socio
     </label>
 
@@ -41,6 +38,6 @@
 
 <br>
 
-<a href="/TPE_WEB2/clientes">Volver al listado</a>
+<a href="<?= BASE_URL ?>clientes">Volver al listado</a>
 
 <?php require './templates/footer.phtml'; ?>

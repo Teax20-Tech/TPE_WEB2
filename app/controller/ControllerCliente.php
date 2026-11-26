@@ -36,7 +36,7 @@ class ControllerCliente {
             $fechaNacimiento
         );
 
-        header('Location: /TPE_WEB2/clientes');
+        header('Location: ' . BASE_URL . 'clientes');   
     }
 
 
@@ -61,7 +61,7 @@ class ControllerCliente {
             $fechaNacimiento
         );
 
-        header('Location: /TPE_WEB2/clientes');
+        header('Location: ' . BASE_URL . 'clientes');    
     }
 
     public function deleteCliente($id) {
@@ -70,8 +70,7 @@ class ControllerCliente {
         try {
             $this->model->deleteCliente($id);
 
-            header('Location: /TPE_WEB2/clientes');
-
+            header('Location: ' . BASE_URL . 'clientes');
         } catch (PDOException $e) {
 
             $clientes = $this->model->getClientes();

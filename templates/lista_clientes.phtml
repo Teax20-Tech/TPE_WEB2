@@ -10,7 +10,7 @@
 
 <?php if (isset($_SESSION['ID_USER'])): ?>
 
-    <a href="/TPE_WEB2/cliente/agregar">Agregar cliente</a>
+    <a href="<?= BASE_URL ?>cliente/agregar">Agregar cliente</a>
 
 <?php endif; ?>
 
@@ -23,18 +23,18 @@
         -
         Socio: <?= $cliente->socio ? 'Sí' : 'No' ?>
         -
-        <a href="/TPE_WEB2/clientes/<?= $cliente->id_cliente ?>/entradas">
+        <a href="<?= BASE_URL ?>clientes/<?= $cliente->id_cliente ?>/entradas">
             Ver entradas
         </a>
 
         <?php if (isset($_SESSION['ID_USER'])): ?>
 
             -
-            <a href="/TPE_WEB2/cliente/editar/<?= $cliente->id_cliente ?>">
+            <a href="<?= BASE_URL ?>cliente/editar/<?= $cliente->id_cliente ?>">
                 Editar
             </a>
 
-            <a href="/TPE_WEB2/cliente/eliminar/<?= $cliente->id_cliente ?>">
+            <a href="<?= BASE_URL ?>cliente/eliminar/<?= $cliente->id_cliente ?>">
                 Eliminar
             </a>
 

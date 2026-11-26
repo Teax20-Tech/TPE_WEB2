@@ -2,7 +2,7 @@
 
 <h1>Agregar entrada</h1>
 
-<form action="/TPE_WEB2/entrada/agregar" method="POST">
+<form action="<?= BASE_URL ?>entrada/agregar" method="POST">
 
     <label>Valor final:</label>
     <input type="number" name="valor_final" required>
@@ -39,6 +39,6 @@
 </form>
 <br>
 
-<a href="/TPE_WEB2/entradas">Volver al listado</a>
+<a href="<?= BASE_URL ?>entradas">Volver al listado</a>
 
 <?php require './templates/footer.phtml'; ?>

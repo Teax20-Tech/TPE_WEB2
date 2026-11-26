@@ -45,7 +45,7 @@ class ControllerEntrada {
             $idCliente
         );
 
-        header('Location: /TPE_WEB2/entradas');
+        header('Location: ' . BASE_URL . 'entradas');    
     }
 
     public function showFormAddEntrada() {
@@ -84,12 +84,12 @@ class ControllerEntrada {
             $idCliente
         );
 
-        header('Location: /TPE_WEB2/entradas');
+        header('Location: ' . BASE_URL . 'entradas');    
     }
 
     public function deleteEntrada($id) {
         AuthHelper::verify();
         $this->model->deleteEntrada($id);
-        header('Location: /TPE_WEB2/entradas');
+        header('Location: ' . BASE_URL . 'entradas');    
     }
 }

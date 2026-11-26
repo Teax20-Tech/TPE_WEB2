@@ -1,5 +1,6 @@
 <?php
 
+require_once './config.php';
 require_once './app/controller/ControllerAuth.php';
 require_once './app/controller/ControllerEntrada.php';
 require_once './app/controller/ControllerCliente.php';

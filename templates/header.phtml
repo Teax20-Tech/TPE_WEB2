@@ -10,26 +10,26 @@ if (session_status() != PHP_SESSION_ACTIVE) {
 <head>
     <meta charset="UTF-8">
     <title>Cine-TPE Web 2</title>
-    <link rel="stylesheet" href="/TPE_WEB2/css/style.css">
+    <link rel="stylesheet" href="<?= BASE_URL ?>css/style.css">
 </head>
 
 <body>
 
     <nav>
-        <a href="/TPE_WEB2/entradas">Entradas</a>
+        <a href="<?= BASE_URL ?>entradas">Entradas</a>
         |
-        <a href="/TPE_WEB2/clientes">Clientes</a>
+        <a href="<?= BASE_URL ?>clientes">Clientes</a>
         |
 
         <?php if (isset($_SESSION['ID_USER'])): ?>
 
             <span>Usuario: <?= $_SESSION['USER_NAME'] ?></span>
             |
-            <a href="/TPE_WEB2/logout">Cerrar sesión</a>
+            <a href="<?= BASE_URL ?>logout">Cerrar sesión</a>
 
         <?php else: ?>
 
-            <a href="/TPE_WEB2/login">Iniciar sesión</a>
+            <a href="<?= BASE_URL ?>login">Iniciar sesión</a>
 
         <?php endif; ?>
     </nav>

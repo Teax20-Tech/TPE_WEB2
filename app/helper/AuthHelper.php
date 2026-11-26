@@ -9,7 +9,7 @@ class AuthHelper {
         }
 
         if (!isset($_SESSION['ID_USER'])) {
-            header('Location: /TPE_WEB2/login');
+            header('Location: ' . BASE_URL . 'login');
             exit;
         }
     }

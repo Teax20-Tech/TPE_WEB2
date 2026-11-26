@@ -4,7 +4,7 @@
 
 <?php if (isset($_SESSION['ID_USER'])): ?>
 
-    <a href="/TPE_WEB2/entrada/agregar">Agregar entrada</a>
+    <a href="<?= BASE_URL ?>entrada/agregar">Agregar entrada</a>
 
 <?php endif; ?>
 
@@ -19,18 +19,18 @@
         -
         Cliente: <?= $entrada->nombre_cliente ?>
         -
-        <a href="/TPE_WEB2/entrada/<?= $entrada->id_entrada ?>">
+        <a href="<?= BASE_URL ?>entrada/<?= $entrada->id_entrada ?>">
             Ver detalle
         </a>
 
         <?php if (isset($_SESSION['ID_USER'])): ?>
 
             -
-            <a href="/TPE_WEB2/entrada/editar/<?= $entrada->id_entrada ?>">
+            <a href="<?= BASE_URL ?>entrada/editar/<?= $entrada->id_entrada ?>">
                 Editar
             </a>
 
-            <a href="/TPE_WEB2/entrada/eliminar/<?= $entrada->id_entrada ?>">
+            <a href="<?= BASE_URL ?>entrada/eliminar/<?= $entrada->id_entrada ?>">
                 Eliminar
             </a>
 

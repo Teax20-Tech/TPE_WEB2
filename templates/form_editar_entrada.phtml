@@ -2,15 +2,14 @@
 
 <h1>Editar entrada</h1>
 
-<form action="/TPE_WEB2/entrada/editar/<?= $entrada->id_entrada ?>" method="POST">
+<form action="<?= BASE_URL ?>entrada/editar/<?= $entrada->id_entrada ?>" method="POST">
 
     <label>Valor final:</label>
     <input
         type="number"
         name="valor_final"
         value="<?= $entrada->valor_final ?>"
-        required
-    >
+        required>
 
     <br><br>
 
@@ -19,8 +18,7 @@
         type="text"
         name="tipo_entrada"
         value="<?= $entrada->tipo_entrada ?>"
-        required
-    >
+        required>
 
     <br><br>
 
@@ -29,8 +27,7 @@
         type="number"
         name="descuento_aplicado"
         value="<?= $entrada->descuento_aplicado ?>"
-        required
-    >
+        required>
 
     <br><br>
 
@@ -41,8 +38,7 @@
 
             <option
                 value="<?= $cliente->id_cliente ?>"
-                <?= $cliente->id_cliente == $entrada->CLIENTE_id_cliente ? 'selected' : '' ?>
-            >
+                <?= $cliente->id_cliente == $entrada->CLIENTE_id_cliente ? 'selected' : '' ?>>
                 <?= $cliente->nombre ?>
             </option>
 
@@ -57,5 +53,5 @@
 </form>
 <br>
 
-<a href="/TPE_WEB2/entradas">Volver al listado</a>
+<a href="<?= BASE_URL ?>entradas">Volver al listado</a>
 <?php require './templates/footer.phtml'; ?>

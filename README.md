@@ -113,12 +113,23 @@ El proyecto utiliza URLs semánticas mediante `.htaccess` y `route.php`.
 Algunos ejemplos:
 
 ```text
-/TPE_WEB2/entradas
-/TPE_WEB2/entrada/1
-/TPE_WEB2/clientes
-/TPE_WEB2/clientes/1/entradas
-/TPE_WEB2/login
+/nombre_de_la_carpeta/entradas
+/nombre_de_la_carpeta/entrada/1
+/nombre_de_la_carpeta/clientes
+/nombre_de_la_carpeta/clientes/1/entradas
+/nombre_de_la_carpeta/login
 ```
+### BASE_URL
+
+El proyecto utiliza una constante BASE_URL definida en
+config.php, que permite obtener dinámicamente la ruta
+base de la aplicación.
+
+Esta constante se utiliza en los enlaces, formularios
+y redirecciones, evitando depender de un nombre de
+directorio específico.
+
+Las imágenes utilizadas desde CSS utilizan rutas relativas.
 
 ## Base de datos y autodeploy
 
@@ -152,11 +163,11 @@ Si no existe, la crea automáticamente y ejecuta `db/db_cine.sql`, generando las
 git clone https://github.com/Teax20-Tech/TPE_WEB2.git
 ```
 
-El proyecto debe quedar accesible desde el servidor web como:
+El proyecto debe ubicarse dentro del directorio público
+del servidor web (htdocs en XAMPP).
 
-```text
-TPE_WEB2
-```
+La carpeta del proyecto puede tener cualquier nombre,
+ya que las rutas se generan dinámicamente mediante BASE_URL.
 
 ### 2. Iniciar Apache y MySQL
 
@@ -191,7 +202,7 @@ Base de datos: tp_especialweb
 Ingresar desde el navegador a:
 
 ```text
-http://localhost/TPE_WEB2/
+http://localhost/nombre_de_la_carpeta/
 ```
 
 Si la base de datos todavía no existe, se crea automáticamente mediante el mecanismo de autodeploy.
@@ -206,6 +217,11 @@ TPE_WEB2/
 │   ├── helper/
 │   ├── model/
 │   └── view/
+│
+├── css/
+│   └── style.css
+│
+├── img/
 │
 ├── db/
 │   └── db_cine.sql

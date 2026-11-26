@@ -26,8 +26,7 @@ class ControllerAuth {
             $_SESSION['ID_USER'] = $usuarioDB->id_usuario;
             $_SESSION['USER_NAME'] = $usuarioDB->usuario;
 
-            header('Location: /TPE_WEB2/entradas');
-
+            header('Location: ' . BASE_URL . 'entradas');
         } else {    
             $this->view->showLogin("Usuario o contraseña incorrectos");
         }
@@ -37,7 +36,7 @@ class ControllerAuth {
         session_start();
         session_destroy();
 
-        header('Location: /TPE_WEB2/entradas');
+        header('Location: ' . BASE_URL . 'entradas');    
     }
 
     public function showLogin() {
